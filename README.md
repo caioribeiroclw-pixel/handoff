@@ -139,6 +139,7 @@ Implementing user authentication feature. Login flow is complete, working on pas
 - **Include file paths**: Helps the next session navigate quickly
 - **Note gotchas**: Things that weren't obvious save time later
 - **Use auto mode carefully**: Good for continuing known tasks, but review mode helps verify context is correct
+- **Treat placeholders as unsafe**: If the latest entry still contains `TODO` or bracketed template placeholders, review it manually; auto-resume should stop because evidence is missing
 - **Separate facts from resume safety**: Put evidence to verify, stale assumptions, and unsafe auto-resume conditions in the Resume Safety Check instead of burying them in prose
 
 ## Optional: Compaction instructions in CLAUDE.md

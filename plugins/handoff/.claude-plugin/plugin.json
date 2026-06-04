@@ -1,6 +1,6 @@
 {
   "name": "handoff",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Preserve and restore context between Claude Code sessions with always-on handoff hooks (auto-save before compaction, auto-inject after)",
   "author": {
     "name": "thepushkarp"

@@ -185,7 +185,7 @@ timestamp="$(date -u +"%Y-%m-%dT%H:%M:%SZ")"
   printf '%s\n' '### Resume Safety Check'
   printf '%s\n' '- Evidence to verify before continuing: (TODO: fill after compaction — files, commands, tests, branch/commit refs)'
   printf '%s\n' '- Staleness / invalidation risks: (TODO: fill after compaction — assumptions that may have changed)'
-  printf '%s\n\n' '- Unsafe to auto-resume if: (TODO: fill after compaction — conditions that require user review)'
+  printf '%s\n\n' '- Unsafe to auto-resume if: any TODO/bracketed placeholder remains, required evidence is missing, or named checks may be stale'
 
   printf '%s\n' '### Model Summary'
   printf '%s\n\n' '(TODO: fill after compaction — 8–12 bullets)'

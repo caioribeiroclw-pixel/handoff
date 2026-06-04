@@ -81,3 +81,4 @@ Create a comprehensive handoff document to preserve context for future Claude se
 - Prioritize actionable next steps over general observations
 - If git is available, include recent commit hashes or branch info
 - Do not let the handoff imply certainty when evidence is missing; put missing checks in Resume Safety Check instead
+- Replace all `TODO` / bracketed placeholders before treating a handoff as resumable; placeholders are missing evidence and make auto-resume unsafe
