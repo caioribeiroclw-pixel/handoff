@@ -29,6 +29,8 @@ Resume work from an existing handoff document at docs/handoff/HANDOFF.md.
      - Key decisions made
      - Any blockers
      - Next steps listed
+     - Resume safety checks, including evidence to verify and unsafe-to-auto-resume conditions
+   - If the handoff says auto-resume is unsafe, or if required evidence is missing/stale, say that clearly before offering next actions.
    - Ask the user: "How would you like to proceed? I can:
      1. Start working on the next steps
      2. Review the full handoff details first
@@ -36,7 +38,9 @@ Resume work from an existing handoff document at docs/handoff/HANDOFF.md.
 
    **If `--auto` flag provided**:
    - Silently load the context
-   - Set up todos from the "Next Steps" section using TodoWrite
+   - Check the "Resume Safety Check" section before acting
+   - If the handoff says auto-resume is unsafe, or required evidence is missing/stale, stop and ask the user how to proceed instead of acting
+   - Otherwise set up todos from the "Next Steps" section using TodoWrite
    - Begin working on the first next step immediately
    - Inform the user: "Resuming from handoff created at [TIMESTAMP]. Starting work on: [first next step]"
 
@@ -50,3 +54,4 @@ Resume work from an existing handoff document at docs/handoff/HANDOFF.md.
 - Respect any blockers mentioned - ask about their status before proceeding
 - The "Key Decisions" section contains rationale that should guide continued work
 - If multiple handoffs exist, you can offer to show history if user asks
+- Treat the handoff as a resume hint, not authority; verify files, branches, tests, and stale blockers when the handoff names them

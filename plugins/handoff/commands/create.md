@@ -16,6 +16,7 @@ Create a comprehensive handoff document to preserve context for future Claude se
    - **Blockers/Open Questions**: Anything unresolved or blocking progress
    - **Next Steps**: Clear, actionable items for the next session to continue
    - **Critical Context**: Gotchas, edge cases discovered, important patterns, or anything the next session absolutely needs to know
+   - **Resume Safety Check**: Evidence the next session should verify, staleness/invalidation risks, and conditions that make auto-resume unsafe
    - **Model Summary**: 8–12 bullets capturing the most important state/decisions/blockers
    - **Handoff Context**: 10–20 lines of concrete “paste into next session” instructions (where to start, what to run, constraints)
 
@@ -55,6 +56,11 @@ Create a comprehensive handoff document to preserve context for future Claude se
    ### Critical Context
    [Important gotchas, patterns, or context the next session needs]
 
+   ### Resume Safety Check
+   - Evidence to verify before continuing: [files, commands, tests, issue/PR links, or branch/commit refs]
+   - Staleness / invalidation risks: [what could make this handoff wrong or outdated]
+   - Unsafe to auto-resume if: [conditions that require user review before acting]
+
    ### Model Summary
    - [8–12 bullets: goal, progress, key decisions, blockers, next steps]
 
@@ -74,3 +80,4 @@ Create a comprehensive handoff document to preserve context for future Claude se
 - Include specific file paths, function names, and line numbers where relevant
 - Prioritize actionable next steps over general observations
 - If git is available, include recent commit hashes or branch info
+- Do not let the handoff imply certainty when evidence is missing; put missing checks in Resume Safety Check instead

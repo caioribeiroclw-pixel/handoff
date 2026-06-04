@@ -37,6 +37,7 @@ Capture current session context to `docs/handoff/HANDOFF.md`.
 - Blockers and open questions
 - Next steps
 - Critical context (gotchas, patterns, etc.)
+- Resume safety checks (evidence to verify, staleness risks, unsafe auto-resume conditions)
 - Model summary (8–12 bullets)
 - Handoff context (pasteable resume instructions)
 
@@ -106,6 +107,11 @@ Implementing user authentication feature. Login flow is complete, working on pas
 - The `AUTH_SECRET` env var must be set or tests fail silently
 - Rate limiting is handled in nginx, not in code
 
+### Resume Safety Check
+- Evidence to verify before continuing: `git status`, `tests/auth.test.ts`, and current branch
+- Staleness / invalidation risks: reset-token expiry decision may have changed in product notes
+- Unsafe to auto-resume if: branch is not the auth branch, tests are failing, or `AUTH_SECRET` is unset
+
 ### Model Summary
 - Login flow is complete; password reset in progress
 - Using JWT sessions for stateless scaling
@@ -133,6 +139,7 @@ Implementing user authentication feature. Login flow is complete, working on pas
 - **Include file paths**: Helps the next session navigate quickly
 - **Note gotchas**: Things that weren't obvious save time later
 - **Use auto mode carefully**: Good for continuing known tasks, but review mode helps verify context is correct
+- **Separate facts from resume safety**: Put evidence to verify, stale assumptions, and unsafe auto-resume conditions in the Resume Safety Check instead of burying them in prose
 
 ## Optional: Compaction instructions in CLAUDE.md
 
